@@ -62,5 +62,21 @@ const vinyls = [
         song: "Chances",
         appleTrackId: "601140644",
         preview: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f2/40/48/f2404879-7005-8ebc-0b87-9144b3b82922/mzaf_17801450943965313114.plus.aac.p.m4a"
+    },
+    {
+        album: "Siamese Dream",
+        artist: "The Smashing Pumpkins",
+        cover: "assets/images/vinyl/SmashingPumpkins_SiameseDream.png",
+        song: "Mayonaise",
+        appleTrackId: "721207988",
+        preview: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/85/cc/06/85cc06eb-adb6-7dc0-f3c6-b251d3a578e1/mzaf_12887461593520156664.plus.aac.p.m4a"
+    },
+    {
+        album: "Nothing's About to Happen to Me",
+        artist: "Mitski",
+        cover: "assets/images/vinyl/Mitski_NothingAbout.png",
+        song: "Cats",
+        appleTrackId: "1860622558",
+        preview: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6d/37/91/6d37918c-7fcd-5d82-c62a-952f118a1fa9/mzaf_5883880918020259846.plus.aac.p.m4a"
     }
 ];
